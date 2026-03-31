@@ -1,0 +1,44 @@
+# Entornos virtuales
+env_fast/
+fastapi/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+
+# Caches / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Variables de entorno / secretos locales
+.env
+.env.*
+
+# Logs
+*.log
+
+# Archivos temporales de SQLite (NO ignoramos chinook.db)
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# OS
+Thumbs.db
+.DS_Store
+
